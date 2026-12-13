@@ -1,36 +1,35 @@
-//Vježba 1
+// CINEMA TICKET SYSTEM//
 
-let city = "Sarajevo";
-console.log (city.length);
+const age = 17;
+const hasTicket = true;
+const isWeekend = true;
+const movieType = "Action";
 
-//Vježba 2
+if (age >= 18 && hasTicket === true){
+    console.log("Entry approved!");
+}
+else if(age < 18 && hasTicket === true){
+    console.log("Entry approved with guardian!");
+}
+else{
+    console.log("Entry denied!");
+}
 
-let message = "Hello world";
-console.log (message.length);
+switch (movieType){
+    case "Action":
+        console.log("Action movie selected");
+    break;
+    case "Comedy":
+        console.log("Comedy movie selected");
+    break;
+    case "Horror":
+        console.log("Horror movie selected");
+    break;
+    default:
+        console.log("Unknown movie type");
+    break;
+}
 
-//Vježba 3
-
-let myFirstName = "Belmin ";
-let myLastName = "Hrnjić"; 
-let fullName = myFirstName + myLastName;
-console.log(fullName.length);
-
-//Vježba 4
-let password = "javascript123";
-let myStr1 ="Password is too short";
-let myStr2= "Password is long enough";
-
-if (password.length >= 8 ){console.log (myStr2);}
-else {console.log (myStr1);}
-
-
-//Vježba 5
-
-let word = "Programming";
-console.log (word.length);
-if (word.length >10){console.log ("This is a long word");}
-else{console.log ("This is a short word");}
-
-
-
-
+if(isWeekend === true){
+    console.log("Weekend discount available!");
+}
