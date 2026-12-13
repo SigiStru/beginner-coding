@@ -34,6 +34,8 @@ JavaScript/
 
 Projects/
 ```
+The JavaScript section currently contains 49 organized exercise
+files across 6 learning modules.
 
 ## Learning Progress
 
@@ -49,6 +51,17 @@ Projects/
 | HTML and CSS | Planned |
 | Personal Projects | Planned |
 
+### Latest Learning Milestone
+
+**December 13, 2026**
+
+- Completed Arrow Functions fundamentals
+- Completed Default Parameters
+- Completed Rest Parameters
+- Practiced combining modern JavaScript features with loops
+- Improved code readability and debugging skills
+
+**Next topic:** Spread Operator
 ## Concepts Covered
 
 ### JavaScript Fundamentals
@@ -102,6 +115,13 @@ Projects/
 - Differences between var and let
 - Block and function scope
 - Const keyword
+- Arrow functions
+- Explicit and implicit return
+- Default parameters
+- Rest parameters
+- Combining regular, default, and rest parameters
+
+## Practice Challenges
 
 ## Practice Challenges
 
@@ -114,6 +134,8 @@ Projects/
 - Profile Lookup
 - Random Number Generator
 - Grading System
+- Salary Calculator
+- Order Price Calculator
 
 ## How to Run the Code
 
