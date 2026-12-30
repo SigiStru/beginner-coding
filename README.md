@@ -82,7 +82,9 @@ I interpret technical drawings, develop and run machining programs, select cutti
 
 CNC programming taught me to break complex jobs into operations, check intermediate results and trace errors back to their source. I bring those habits to software development. My long-term goal is to build web applications that help manufacturing teams manage work orders, tools and quality checks.
 
+
 ---
 
 *Learning by doing, one step at a time.*
-“I’m learning to code to understand AI, not to compete with it.”
+
+> **"I'm learning to code to understand AI, not to compete with it."**
