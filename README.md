@@ -1,223 +1,88 @@
-
 # Beginner Coding Journey
 
-## About This Repository
+I'm Belmin Hrnjic, a CNC programmer and operator learning JavaScript. I use problems from the machine shop to practice writing software. For example, how should a program handle a machine reading that is lower than the previous one?
 
-This repository documents my journey into software development,
-starting with JavaScript fundamentals and gradually progressing
-towards modern web development.
+[JavaScript exercises](JavaScript/README.md) · [CNC machine management](Projects/cnc-machine-management.js) · [Employee management](Projects/employee-management.js)
 
-It contains coding exercises, practical challenges, learning
-examples, and future personal projects.
+## Console projects
 
-My goal is to build a strong programming foundation through
-consistent practice, problem-solving, and hands-on experience.
+| Project | What it does | What I practiced |
+| --- | --- | --- |
+| [CNC Machine Management](Projects/cnc-machine-management.js) | Tracks operating hours, calculates costs and reports when service is due. It rejects decreases in recorded hours and nonpositive hourly rates. | Classes, getters, setters and input validation |
+| [Employee Management](Projects/employee-management.js) | Tracks raises, experience, bonuses and employment status. It generates a report for each employee. | Methods, early returns, percentage calculations and template literals |
 
-## Technologies and Tools
+## How to run the projects
 
-- JavaScript (ES6+)
-- Node.js
-- Visual Studio Code
-- Git
-- GitHub
-
-## Repository Structure
-
-```text
-JavaScript/
-├── 01-Fundamentals/
-├── 02-Functions/
-├── 03-Conditionals/
-├── 04-Objects-and-Arrays/
-├── 05-Loops/
-└── 06-Modern-JavaScript/
-
-Projects/
-```
-The JavaScript section currently contains 49 organized exercise
-files across 6 learning modules.
-
-## Learning Progress
-
-| Topic | Status |
-|---|---|
-| JavaScript Fundamentals | Completed |
-| Functions | Completed |
-| Conditional Statements | Completed |
-| Objects and Arrays | Completed |
-| Loops | Completed |
-| Modern JavaScript | In Progress |
-| DOM Manipulation | Planned |
-| HTML and CSS | Planned |
-| Personal Projects | Planned |
-
-### Latest Learning Milestone
-
-**December 13, 2026**
-
-- Completed Arrow Functions fundamentals
-- Completed Default Parameters
-- Completed Rest Parameters
-- Practiced combining modern JavaScript features with loops
-- Improved code readability and debugging skills
-
-**Next topic:** Spread Operator
-## Concepts Covered
-
-### JavaScript Fundamentals
-
-- Variables and data types
-- Arithmetic operators
-- Strings and string manipulation
-- Arrays and nested arrays
-- Array methods
-
-### Functions
-
-- Function declarations
-- Parameters and arguments
-- Global and local scope
-- Return values
-- Queue management
-
-### Conditional Statements
-
-- Boolean values
-- Comparison and logical operators
-- If, else if, and else statements
-- Switch statements
-- Returning boolean values
-- Early returns
-
-### Objects and Arrays
-
-- Object creation
-- Dot and bracket notation
-- Adding, updating, and deleting properties
-- Lookup objects
-- Nested objects and arrays
-- Dynamic property access
-
-### Loops
-
-- While loops
-- For loops
-- Do...while loops
-- Nested loops
-- Iterating through arrays
-- Counting and filtering values
-
-### Modern JavaScript
-
-- Random number generation
-- parseInt() and radix
-- Ternary operators
-- Differences between var and let
-- Block and function scope
-- Const keyword
-- Arrow functions
-- Explicit and implicit return
-- Default parameters
-- Rest parameters
-- Combining regular, default, and rest parameters
-
-## Practice Challenges
-
-## Practice Challenges
-
-- Queue Management System
-- Golf Score Calculator
-- Counting Cards
-- Record Collection
-- Music Collection
-- FizzBuzz
-- Profile Lookup
-- Random Number Generator
-- Grading System
-- Salary Calculator
-- Order Price Calculator
-
-## How to Run the Code
-
-Make sure Node.js is installed on your computer.
-
-Open the repository in Visual Studio Code and run an exercise
-using the terminal.
-
-Example:
+Install [Node.js](https://nodejs.org/), open a terminal in the repository root and run either command.
 
 ```bash
-node JavaScript/05-Loops/07-fizzbuzz.js
+node Projects/cnc-machine-management.js
+node Projects/employee-management.js
 ```
 
-## Upcoming Projects
+Both examples run without additional npm packages. They intentionally test invalid inputs, so validation messages are expected.
 
-- JavaScript Quiz Application
-- Calculator
-- To-Do List Application
+In the CNC example, try changing the last hours reading to a lower value. The final report should keep the last accepted reading of 6,000 hours. At 120 BAM per hour, the total stays at 720,000 BAM. The 5,000-hour service threshold is an assumption for this exercise.
 
-## Future Goals
+## Learning progress
 
-- Continue learning modern JavaScript
-- Learn DOM manipulation
-- Develop HTML and CSS skills
-- Build interactive web applications
-- Improve problem-solving skills
-- Create a professional developer portfolio
+The [JavaScript folder](JavaScript/) contains 71 exercise files across seven learning modules and a practice folder. The two console projects live separately in [Projects](Projects/).
 
-## About the Author
+| Module | Concepts covered | Status |
+| --- | --- | --- |
+| [01 · Fundamentals](JavaScript/01-Fundamentals/) | Variables, data types, arithmetic, strings and array methods | Completed |
+| [02 · Functions](JavaScript/02-Functions/) | Parameters, arguments, scope, return values and queues | Completed |
+| [03 · Conditionals](JavaScript/03-Conditionals/) | Booleans, comparisons, logical operators, branching and early returns | Completed |
+| [04 · Objects and arrays](JavaScript/04-Objects-and-Arrays/) | Nested data, lookup objects, dynamic property access and updates | Completed |
+| [05 · Loops](JavaScript/05-Loops/) | While, do...while, for and nested loops, counting and filtering | Completed |
+| [06 · Modern JavaScript](JavaScript/06-Modern-JavaScript/) | Arrow functions, default and rest parameters, spread, destructuring, template literals, method shorthand and `this` | In progress |
+| [07 · Classes and accessors](JavaScript/07-Classes-and-Accessors/) | Constructors, instances, prototypes, getters, setters and validation | Basics completed |
+| [Practice](JavaScript/Practice/) | Exercises combining multiple topics | Ongoing |
+
+### Latest learning milestone
+
+**December 30, 2026**
+
+I tested how the machine class handles invalid data at two different points. When a machine is created with invalid hours and an invalid rate, it starts at 0 hours and 80 BAM per hour. Once it has valid readings, rejected updates leave those readings unchanged.
+
+**Next topic** — JavaScript modules, including named and default exports and imports.
+
+## Practice challenges
+
+- **Data lookup and updates** — Profile Lookup, Record Collection, Music Collection, [Product Lookup](JavaScript/Practice/03-product-lookup.js) and [Student Lookup](JavaScript/Practice/05-student-lookup.js)
+- **Calculations** — Salary Calculator, Order Price Calculator, [Shopping Cart](JavaScript/Practice/01-shopping-cart.js) and [Employee Performance](JavaScript/Practice/04-employee-performance.js)
+- **Control flow** — Queue Management, Golf Score Calculator, Counting Cards, FizzBuzz, Random Number Generator and Grading System
+- **CNC data** — [Machine Upgrades](JavaScript/Practice/06-machine-upgrades.js) with independent copies of nested objects and arrays
+
+## Tools and next steps
+
+I work with JavaScript (ES6+), Node.js, Visual Studio Code, Git and GitHub. After JavaScript modules, I plan to learn HTML, CSS, DOM manipulation and browser events. My first planned browser project is a JavaScript quiz, followed by a calculator and a to-do list.
+
+## About the author
 
 ### Belmin Hrnjic
 
 **CNC Programmer & Operator | Aspiring Software Developer**
 
-I am a CNC Programmer and Operator with 7 years of professional experience in precision manufacturing, CNC machining, and CAM programming.
+I have seven years of professional experience in precision manufacturing, CNC machining and CAM programming, including approximately three years leading a team.
 
-My professional background includes working with complex technical drawings, developing and executing machining programs, selecting appropriate cutting tools, performing dimensional corrections, and applying machining strategies.
+I interpret technical drawings, develop and run machining programs, select cutting tools, adjust machining parameters and correct dimensions. My work includes troubleshooting and quality control on 3-axis and 5-axis machines.
 
-### Professional Experience
+### Technical experience
 
-- 7 years of experience in CNC programming and machining
-- Approximately 3 years of team leadership experience
-- Experience with 3-axis and 5-axis CNC machining
-- CAM programming using ESPRIT
-- Advanced technical drawing interpretation
-- Cutting tool selection and machining parameter adjustments
-- Troubleshooting and technical problem-solving
+| Area | Experience |
+| --- | --- |
+| CAM software | ESPRIT CAM |
+| CNC control systems | HAAS, FANUC, HEIDENHAIN |
+| HAAS UMC series | UMC-500, UMC-500SS, UMC-750, UMC-750SS |
+| Other HAAS machines | VR-11, GM-2, GM-2-5AX, VM-3, VM-6, VF-2, VF-6, VF-9 |
+| Additional machines | AXA with HEIDENHAIN control, Skymill and PONC with FANUC control |
 
-### Technical Experience
+### Transition into software development
 
-**CAM Software**
-- ESPRIT CAM
-
-**CNC Control Systems**
-- HAAS
-- FANUC
-- HEIDENHAIN
-
-**CNC Machines**
-- HAAS UMC-500, UMC-500SS, UMC-750, UMC-750SS
-- HAAS VR-11
-- HAAS GM-2 and GM-2-5AX
-- HAAS VM-3 and VM-6
-- HAAS VF-2, VF-6 and VF-9
-- AXA – HEIDENHAIN control
-- Skymill – FANUC control
-- PONC – FANUC control
-
-### Transition into Software Development
-
-After several years in the manufacturing industry, I am expanding my technical knowledge into software development.
-
-My experience in CNC programming has provided me with a strong foundation in logical thinking, precision, process optimization, troubleshooting, and structured problem-solving.
-
-I am currently learning JavaScript and working towards developing practical skills in modern web development.
-
-My long-term goal is to combine my industrial experience with software development knowledge and build a career in technology.
+CNC programming taught me to break complex jobs into operations, check intermediate results and trace errors back to their source. I bring those habits to software development. My long-term goal is to build web applications that help manufacturing teams manage work orders, tools and quality checks.
 
 ---
 
-This repository is continuously updated as I learn new concepts
-and complete new exercises.
-
-Learning by doing, one step at a time.
+*Learning by doing, one step at a time.*
+“I’m learning to code to understand AI, not to compete with it.”
