@@ -1,5 +1,23 @@
 # JavaScript practice
 
+## [08 · JavaScript modules](08-Modules/)
+
+In the [CNC production report](08-Modules/06-Combined-Exports/), I combined three modules.
+
+- [Machine.js](08-Modules/06-Combined-Exports/Machine.js) exports the machine class by default and `calculateMachineCost` by name.
+- [production.js](08-Modules/06-Combined-Exports/production.js) exports functions for machining time, material weight and material cost.
+- [main.js](08-Modules/06-Combined-Exports/main.js) imports the class as `CncMachine`, aliases the cost function as `machineCost` and groups the production functions under `production`.
+
+Run the report from the repository root.
+
+```bash
+node JavaScript/08-Modules/06-Combined-Exports/main.js
+```
+
+For 40 parts at 15 minutes each, the order takes 10 hours. At 100 BAM per hour, machining costs 1,000 BAM. Each part uses 2 kg of material at 5 BAM per kg, adding 400 BAM to the order. The total is **1,400 BAM**, or **35 BAM per part**.
+
+I tested two cases where the price matters. Omitting the price uses the default of 5 BAM per kg. Passing `0` explicitly makes the material cost zero.
+
 ## December 14–30, 2026
 
 These exercises build on the first six modules. Each file runs independently with Node.js. Run the examples below from the repository root.

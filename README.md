@@ -26,7 +26,7 @@ In the CNC example, try changing the last hours reading to a lower value. The fi
 
 ## Learning progress
 
-The [JavaScript folder](JavaScript/) contains 71 exercise files across seven learning modules and a practice folder. The two console projects live separately in [Projects](Projects/).
+The [JavaScript folder](JavaScript/) contains 85 JavaScript files across eight learning modules and a practice folder. The two console projects live separately in [Projects](Projects/).
 
 | Module | Concepts covered | Status |
 | --- | --- | --- |
@@ -37,15 +37,16 @@ The [JavaScript folder](JavaScript/) contains 71 exercise files across seven lea
 | [05 · Loops](JavaScript/05-Loops/) | While, do...while, for and nested loops, counting and filtering | Completed |
 | [06 · Modern JavaScript](JavaScript/06-Modern-JavaScript/) | Arrow functions, default and rest parameters, spread, destructuring, template literals, method shorthand and `this` | In progress |
 | [07 · Classes and accessors](JavaScript/07-Classes-and-Accessors/) | Constructors, instances, prototypes, getters, setters and validation | Basics completed |
+| [08 · Modules](JavaScript/08-Modules/) | Named and default exports, import aliases and namespace imports | Completed |
 | [Practice](JavaScript/Practice/) | Exercises combining multiple topics | Ongoing |
 
 ### Latest learning milestone
 
-**December 30, 2026**
+**January 1, 2027**
 
-I tested how the machine class handles invalid data at two different points. When a machine is created with invalid hours and an invalid rate, it starts at 0 hours and 80 BAM per hour. Once it has valid readings, rejected updates leave those readings unchanged.
+I built a [CNC production report](JavaScript/08-Modules/06-Combined-Exports/) that calculates the cost of a work order and the cost per part. I used the hours needed for the order to calculate machining costs and the machine’s lifetime hours to check whether service is due.
 
-**Next topic** — JavaScript modules, including named and default exports and imports.
+While testing, I expected 1,000 BAM for ten hours of machining but got 800 BAM. Printing the machine object revealed two properties, `_hourlyRate` and `_horulyRate`. The setter wrote to one while the getter read the other.
 
 ## Practice challenges
 
@@ -56,7 +57,7 @@ I tested how the machine class handles invalid data at two different points. Whe
 
 ## Tools and next steps
 
-I work with JavaScript (ES6+), Node.js, Visual Studio Code, Git and GitHub. After JavaScript modules, I plan to learn HTML, CSS, DOM manipulation and browser events. My first planned browser project is a JavaScript quiz, followed by a calculator and a to-do list.
+I work with JavaScript (ES6+), Node.js, Visual Studio Code, Git and GitHub. I plan to learn HTML, CSS, DOM manipulation and browser events. My first planned browser project is a JavaScript quiz, followed by a calculator and a to-do list.
 
 ## About the author
 
